@@ -1,0 +1,51 @@
+/* ===== Spin Animation (3D Rotation) ===== */
+@keyframes spinSlow {
+  from {
+    transform: rotateY(0deg);
+  }
+  to {
+    transform: rotateY(360deg);
+  }
+}
+
+.animate-spinSlow {
+  animation: spinSlow 6s linear infinite;
+  transform-style: preserve-3d;
+}
+
+/* ===== Slide Fade Animation ===== */
+@keyframes slideFade {
+  0% {
+    opacity: 0;
+    transform: translateX(-30px);
+  }
+  20% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+  80% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+  100% {
+    opacity: 0;
+    transform: translateX(30px);
+  }
+}
+
+.animate-slideFade {
+  animation: slideFade 6s ease-in-out infinite;
+}
+
+/* ===== Animation Delays ===== */
+.delay-0 {
+  animation-delay: 0s;
+}
+
+.delay-200 {
+  animation-delay: 0.8s;
+}
+
+.delay-400 {
+  animation-delay: 1.6s;
+}
